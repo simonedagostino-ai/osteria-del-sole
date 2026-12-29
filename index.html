@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Osteria del Sole · Ristorante a Milano | Cucina italiana</title>
+<meta name="description" content="Osteria del Sole a Milano: pasta fresca fatta a mano, secondi alla brace, dolci della casa e vini locali. Menu, chef, galleria, eventi e contatti. Prenota per telefono." />
+<meta property="og:title" content="Osteria del Sole · Ristorante a Milano" />
+<meta property="og:description" content="Cucina italiana tradizionale, ingredienti freschi e piatti fatti a mano." />
+<meta property="og:image" content="/images/hero-pasta.jpg" />
+<meta property="og:type" content="website" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Osteria del Sole","servesCuisine":"Italiana","telephone":"+39 02 1234 5678","address":{"@type":"PostalAddress","streetAddress":"Via Roma 12","addressLocality":"Milano","postalCode":"20121","addressCountry":"IT"},"priceRange":"€€"}</script>
+<meta name="theme-color" content="#080808" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Osteria del Sole" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23080808'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='%23D4AF37' stroke-width='3'/%3E%3Cg stroke='%23D4AF37' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32%208v8M32%2048v8M8%2032h8M48%2032h8M15%2015l6%206M43%2043l6%206M49%2015l-6%206M21%2043l-6%206'/%3E%3C/g%3E%3C/svg%3E" />
+<link rel="preload" href="/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/cormorant-garamond-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/jost.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/css/site.css?v=2" />
+</head>
+<body>
+<a class="skip" href="#home">Salta al contenuto principale</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav" data-open="false">
+  <div class="wrap nav__in">
+    <a class="brand" href="#home" aria-label="Osteria del Sole, torna all'inizio">
+      <span class="brand__mark" aria-hidden="true">O</span>
+      <span>
+        <span class="brand__name">Osteria del Sole</span>
+        <span class="brand__sub">Cucina italiana · dal 1998</span>
+      </span>
+    </a>
+    <nav class="nav__links" id="nav-links" aria-label="Navigazione principale">
+      <a class="nav__link is-active" href="#home">Home</a>
+      <a class="nav__link" href="#esperienza">Esperienza</a>
+      <a class="nav__link" href="#menu">Menu</a>
+      <a class="nav__link" href="#bar">Bar 3D</a>
+      <a class="nav__link" href="#galleria">Galleria</a>
+      <a class="nav__link" href="#recensioni">Recensioni</a>
+      <a class="nav__link" href="#contatti">Contatti</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--primary btn--sm" href="#prenota">Prenota un tavolo</a>
+      <button class="nav__burger" id="burger" type="button" aria-label="Apri il menu di navigazione" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__glow" data-parallax="0.16"></div>
+  <div class="hero__grid" data-parallax="0.05"></div>
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero__particles" id="particles" aria-hidden="true"></div>
+
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <div class="hero__logo brand">
+        <span class="brand__mark" aria-hidden="true">O</span>
+        <span>
+          <span class="brand__name">Osteria del Sole</span>
+          <span class="brand__sub">Cucina italiana · dal 1998</span>
+        </span>
+      </div>
+      <h1>
+        <span class="line"><span data-text="hero_title_1">La tradizione,</span></span>
+        <span class="line"><span data-text="hero_title_2"><em class="gold-text italic">ogni giorno.</em></span></span>
+      </h1>
+      <p class="hero__sub" data-text="hero_sub">Pasta fresca ogni mattina, ingredienti di stagione e ricette di famiglia. Un'osteria calda nel cuore di Milano, dove ogni piatto racconta una storia.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#prenota" data-magnetic><span data-text="cta_primary">Prenota un tavolo</span>
+          <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#menu" data-magnetic><span data-text="cta_secondary">Scopri il menu</span></a>
+      </div>
+      <div class="hero__meta">
+        <div><b data-count="28" data-suffix="">0</b><span>Anni di cucina</span></div>
+        <div><b data-count="15" data-suffix="">0</b><span>Piatti in menu</span></div>
+        <div><b data-count="12" data-suffix="">0</b><span>Produttori locali</span></div>
+        <div><b data-count="100" data-suffix="%">0</b><span>Pasta fresca</span></div>
+      </div>
+    </div>
+
+    <div class="hero__visual" id="hero-visual">
+      <div class="hero-frame" id="hero-frame">
+        <span class="chip" style="position:absolute;top:18px;left:18px;z-index:3"><i aria-hidden="true"></i><span data-text="hero_chip">La sala</span></span>
+        <img class="hero-frame__img" id="hero-img" src="/images/interno.jpg" alt="Sala dell'Osteria del Sole con tavoli in legno e luce calda" width="1200" height="648" fetchpriority="high" decoding="async" />
+        <div class="hero-frame__tag">
+          <div>
+            <h4>Cucina italiana &middot; dal 1998</h4>
+            <p>Pasta fresca, brace e cantina</p>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-card hero-card--a">
+        <img src="/images/hero-pasta.jpg" alt="Tagliatelle fresche con ragù, parmigiano e basilico" width="1200" height="648" loading="lazy" decoding="async" />
+        <figcaption><b>15</b> piatti in menu</figcaption>
+      </figure>
+      <div class="hero-card hero-card--b">
+        <b>4,8</b><span>Recensioni</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true"><span>Scorri</span><i></i></div>
+</section>
+
+<!-- ============ STATS / MARQUEE-style value strip ============ -->
+<section class="section section--tint" style="padding-block:clamp(48px,6vw,72px)">
+  <div class="wrap">
+    <div class="value-strip">
+      <div data-reveal>
+        <p class="eyebrow">Cucina di famiglia</p>
+        <h3>Pasta fresca, ingredienti di stagione.</h3>
+        <p style="color:var(--muted);font-size:.92rem;margin-top:.6rem">Ogni piatto nasce da ricette di famiglia e da quello che il mercato offre di meglio: pochi ingredienti, scelti bene.</p>
+      </div>
+      <div data-reveal style="transition-delay:.1s">
+        <p class="eyebrow">Atmosfera</p>
+        <h3>Una sala calda, luci basse, tavoli in legno.</h3>
+        <p style="color:var(--muted);font-size:.92rem;margin-top:.6rem">Un ambiente pensato per stare insieme: pranzi in famiglia, cene tra amici e piccole celebrazioni, a due passi dal centro di Milano.</p>
+      </div>
+      <div data-reveal style="transition-delay:.2s">
+        <p class="eyebrow">Ospitalità</p>
+        <h3>Servizio attento, mai invadente.</h3>
+        <p style="color:var(--muted);font-size:.92rem;margin-top:.6rem">Dalla prima accoglienza all'ultimo caffè, il ritmo è quello di casa: nessuna fretta, ogni piatto arriva quando è pronto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESPERIENZA ============ -->
+<section class="section" id="esperienza">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">L'esperienza</p>
+      <h2 data-text="section_experience">Tre modi per vivere <span class="italic gold-text">l'Osteria.</span></h2>
+      <p class="lead">La cucina, la sala e le occasioni. Passa il mouse sulle card (o toccale su mobile) per scoprire cosa rende diversa ogni esperienza.</p>
+    </div>
+
+    <div class="exp-grid" id="exp-grid">
+      <article class="card3d" data-tilt data-tilt-max="7" tabindex="0" data-exp="0">
+        <span class="card3d__num" aria-hidden="true">01</span>
+        <div class="card3d__img"><img src="/images/sfoglia.jpg" alt="Sfoglia fresca tirata a mano in cucina" loading="lazy" decoding="async" /></div>
+        <div class="card3d__body">
+          <h3>La cucina</h3>
+          <p>Pasta fresca ogni mattina, ragù lenti e piatti di famiglia.</p>
+          <div class="card3d__more">
+            <ul>
+              <li>Tagliatelle al ragù cotte 8 ore</li>
+              <li>Ravioli chiusi a mano</li>
+              <li>Dolci preparati in casa</li>
+            </ul>
+          </div>
+          <button class="btn btn--ghost btn--sm" type="button" data-exp-more="0">Scopri di più</button>
+          <p class="card3d__hint">Tocca o passa il mouse per i dettagli</p>
+        </div>
+      </article>
+
+      <article class="card3d" data-tilt data-tilt-max="7" tabindex="0" data-exp="1">
+        <span class="card3d__num" aria-hidden="true">02</span>
+        <div class="card3d__img"><img src="/images/tavolo.jpg" alt="Tavolo apparecchiato con calici e candele nella sala dell'Osteria del Sole" loading="lazy" decoding="async" /></div>
+        <div class="card3d__body">
+          <h3>La sala</h3>
+          <p>Luci calde, tavoli in legno e un'atmosfera accogliente nel cuore di Milano.</p>
+          <div class="card3d__more">
+            <ul>
+              <li>Sala fino a 30 ospiti</li>
+              <li>Cantina con vini locali</li>
+              <li>Servizio attento e discreto</li>
+            </ul>
+          </div>
+          <button class="btn btn--ghost btn--sm" type="button" data-exp-more="1">Scopri di più</button>
+          <p class="card3d__hint">Tocca o passa il mouse per i dettagli</p>
+        </div>
+      </article>
+
+      <article class="card3d" data-tilt data-tilt-max="7" tabindex="0" data-exp="2">
+        <span class="card3d__num" aria-hidden="true">03</span>
+        <div class="card3d__img"><img src="/images/cena.jpg" alt="Tavolo apparecchiato con candele per una cena privata" loading="lazy" decoding="async" /></div>
+        <div class="card3d__body">
+          <h3>Le occasioni</h3>
+          <p>Cene private, compleanni e cene aziendali con menù su misura.</p>
+          <div class="card3d__more">
+            <ul>
+              <li>Menù concordati con lo chef</li>
+              <li>Sala riservata fino a 30 persone</li>
+              <li>Allestimento e orari su misura</li>
+            </ul>
+          </div>
+          <button class="btn btn--ghost btn--sm" type="button" data-exp-more="2">Scopri di più</button>
+          <p class="card3d__hint">Tocca o passa il mouse per i dettagli</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="section section--tint" id="menu">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Il menu</p>
+      <h2 data-text="section_menu">I nostri <span class="italic gold-text">piatti.</span></h2>
+      <p class="lead">Scegli una categoria per filtrare i piatti, poi apri la scheda di ogni proposta per leggere ingredienti, allergeni e dettagli di servizio.</p>
+    </div>
+
+    <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Categorie del menu"></div>
+    <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+    <div class="menu-note" data-reveal>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+      <p style="margin:0">Indicare sempre eventuali allergie o intolleranze al personale di sala: la cucina conferma ingredienti e allergeni prima dell'ordine.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COCKTAIL 3D ============ -->
+<section class="section" id="bar">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Aperitivi &amp; cantina</p>
+      <h2 data-text="section_bar">Gli aperitivi, <span class="italic gold-text">in 3D.</span></h2>
+      <p class="lead">Gli aperitivi della casa, modellati in tempo reale nel browser: trascina il bicchiere per ruotarlo, scegli un drink e guarda cambiare liquido, ghiaccio e guarnizione.</p>
+    </div>
+
+    <div class="drink">
+      <div class="drink__stage" id="drink-stage" data-reveal="zoom">
+        <canvas id="drink-canvas" aria-hidden="true"></canvas>
+        <img class="drink__fallback" id="drink-fallback" src="/images/calice.jpg" alt="Calice di vino rosso accanto a una candela accesa" width="800" height="1200" loading="lazy" decoding="async" />
+        <span class="chip drink__tag"><i aria-hidden="true"></i><span id="drink-tag">Modello 3D live</span></span>
+        <div class="drink__tools">
+          <button class="drink__tool" id="drink-ccw" type="button" title="Ruota a sinistra" aria-label="Ruota il cocktail a sinistra">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/></svg>
+          </button>
+          <button class="drink__tool" id="drink-spin" type="button" aria-pressed="true" title="Rotazione automatica" aria-label="Ferma la rotazione automatica">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+          </button>
+          <button class="drink__tool" id="drink-cw" type="button" title="Ruota a destra" aria-label="Ruota il cocktail a destra">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v5h5"/></svg>
+          </button>
+          <button class="drink__tool" id="drink-reset" type="button" title="Vista frontale" aria-label="Riporta il cocktail in vista frontale">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+          </button>
+        </div>
+        <div class="drink__hint" id="drink-hint">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 11V6.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6v-2a1.5 1.5 0 0 1 3 0"/></svg>
+          <span>Trascina per ruotare</span>
+        </div>
+      </div>
+
+      <div class="drink__panel" data-reveal="right">
+        <p class="eyebrow">Aperitivi</p>
+        <div class="drink__list" id="drink-list" role="tablist" aria-label="Aperitivi disponibili" aria-orientation="vertical"></div>
+        <div class="drink__detail" id="drink-detail" role="tabpanel" aria-live="polite"></div>
+        <p class="drink__note"><b style="color:var(--gold-2);font-weight:500">Nota:</b> modello 3D illustrativo generato nel browser con Three.js. Ricette e gradazioni sono indicative.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERIA ============ -->
+<section class="section" id="galleria">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Galleria</p>
+      <h2 data-text="section_gallery">La nostra <span class="italic gold-text">atmosfera.</span></h2>
+      <p class="lead">Una selezione di ambienti, piatti e momenti. Apri una fotografia per vederla a grandezza maggiore: usa le frecce o i tasti &larr; &rarr; e chiudi con ESC.</p>
+    </div>
+    <div class="gallery" id="gallery" data-reveal="zoom"></div>
+  </div>
+</section>
+
+<!-- ============ PRENOTAZIONE ============ -->
+<section class="section section--tint" id="prenota">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Prenotazione</p>
+      <h2 data-text="section_reservation">Prenota il tuo <span class="italic gold-text">tavolo.</span></h2>
+      <p class="lead">Compila il modulo: il sito prepara l'email con tutti i tuoi dati. La controlli, la copi e la invii dal tuo Gmail in un clic.</p>
+    </div>
+
+    <div class="reserve">
+      <div class="panel" data-reveal="left">
+        <form id="booking-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="bk-name">Nome e cognome <span class="req" aria-hidden="true">*</span></label>
+              <input id="bk-name" name="name" type="text" autocomplete="name" placeholder="Mario Rossi" aria-describedby="err-name" required />
+              <span class="err" id="err-name" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="bk-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="bk-email" name="email" type="email" autocomplete="email" placeholder="mario.rossi@email.it" aria-describedby="err-email" required />
+              <span class="err" id="err-email" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="bk-phone">Telefono <span class="req" aria-hidden="true">*</span></label>
+              <input id="bk-phone" name="phone" type="tel" autocomplete="tel" placeholder="+39 333 000 0000" aria-describedby="err-phone" required />
+              <span class="err" id="err-phone" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="bk-people">Numero di persone <span class="req" aria-hidden="true">*</span></label>
+              <select id="bk-people" name="people" aria-describedby="err-people" required>
+                <option value="">Seleziona…</option>
+              </select>
+              <span class="err" id="err-people" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="bk-adults">Adulti</label>
+              <input id="bk-adults" name="adults" type="number" min="1" max="12" inputmode="numeric" placeholder="2" />
+              <span class="err" id="err-adults" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="bk-children">Bambini</label>
+              <input id="bk-children" name="children" type="number" min="0" max="12" inputmode="numeric" placeholder="0" />
+              <span class="err" id="err-children" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="bk-children-ages">Età dei bambini</label>
+              <input id="bk-children-ages" name="children_ages" type="text" maxlength="60" placeholder="4 e 7 anni" />
+            </div>
+            <div class="field">
+              <label for="bk-date">Data <span class="req" aria-hidden="true">*</span></label>
+              <input id="bk-date" name="date" type="date" aria-describedby="err-date" required />
+              <span class="err" id="err-date" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="bk-time">Orario <span class="req" aria-hidden="true">*</span></label>
+              <select id="bk-time" name="time" aria-describedby="err-time" required>
+                <option value="">Seleziona…</option>
+              </select>
+              <span class="err" id="err-time" role="alert"></span>
+            </div>
+            <div class="field field--full">
+              <label for="bk-allergies">Allergie e intolleranze</label>
+              <input id="bk-allergies" name="allergies" type="text" maxlength="200" placeholder="Es. allergia alle noci, intolleranza al lattosio" aria-describedby="allergies-note" />
+              <p class="form-note" id="allergies-note" style="margin:.35rem 0 0">Le segnalazioni vengono inoltrate alla cucina, che le verifica prima di risponderti.</p>
+            </div>
+            <div class="field">
+              <label for="bk-preferences">Preferenze alimentari</label>
+              <input id="bk-preferences" name="preferences" type="text" maxlength="200" placeholder="Vegetariano, vegano, senza glutine…" />
+            </div>
+            <div class="field">
+              <label for="bk-accessibility">Accessibilità</label>
+              <select id="bk-accessibility" name="accessibility">
+                <option value="">Nessuna esigenza</option>
+                <option value="Sedia a rotelle">Sedia a rotelle</option>
+                <option value="Passeggino">Passeggino</option>
+                <option value="Atrio senza gradini">Atrio senza gradini</option>
+                <option value="Altro (lo scrivo nelle note)">Altro (lo scrivo nelle note)</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="bk-notes">Richieste particolari e note</label>
+              <textarea id="bk-notes" name="notes" placeholder="Seggiolone, occasione speciale, tavolo preferito…"></textarea>
+              <span class="err" id="err-notes" role="alert"></span>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn--primary" type="submit" id="bk-submit" data-magnetic>Genera email
+              <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <button class="btn btn--ghost" type="reset" id="bk-reset">Cancella i campi</button>
+          </div>
+          <p class="booking-error" id="booking-error" role="alert"></p>
+          <p class="form-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.2 8.3-8 9-4.8-.7-8-4.5-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>Il modulo non invia nulla e non salva i dati: prepara soltanto l'email nel tuo browser. La invii tu dal tuo Gmail, quindi puoi controllarla prima.</span>
+          </p>
+        </form>
+
+        <div class="summary" id="booking-summary" aria-live="polite" tabindex="-1">
+          <span class="summary__badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>
+            Email pronta
+          </span>
+          <h3>La tua richiesta è pronta da inviare</h3>
+          <p style="color:var(--muted);font-size:.9rem;margin-bottom:0" id="summary-note">Controlla il testo, copialo e invialo dal tuo Gmail. La prenotazione non è ancora confermata: il ristorante ti risponde per confermare la disponibilità.</p>
+          <div class="notice notice--allergy" id="bk-allergy-warning" hidden>
+            <b>Allergie o intolleranze indicate.</b> L'email chiede al ristorante di verificare con la cucina prima di proporti i piatti: nessun piatto è dichiarato sicuro.
+          </div>
+          <dl class="summary__rows" id="summary-rows"></dl>
+          <div class="form-grid mail-preview">
+            <div class="field field--full">
+              <label for="bk-to">Destinatario</label>
+              <input id="bk-to" type="email" readonly />
+            </div>
+            <div class="field field--full">
+              <label for="bk-subject">Oggetto</label>
+              <input id="bk-subject" type="text" maxlength="160" />
+            </div>
+            <div class="field field--full">
+              <label for="bk-body">Testo dell'email <span class="mail-preview__hint">(modificabile)</span></label>
+              <textarea id="bk-body" rows="18" spellcheck="true"></textarea>
+            </div>
+          </div>
+          <div class="form-actions mail-actions">
+            <button class="btn btn--primary" type="button" id="bk-copy" data-magnetic>Copia email</button>
+            <button class="btn btn--primary" type="button" id="bk-gmail" data-magnetic>Apri Gmail
+              <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="form-actions mail-actions mail-actions--secondary">
+            <button class="btn btn--ghost" type="button" id="bk-copy-subject">Copia oggetto</button>
+            <button class="btn btn--ghost" type="button" id="bk-copy-body">Copia testo</button>
+          </div>
+          <p class="form-note" id="bk-hint">Dopo «Apri Gmail» incolla il testo con <b>Ctrl+V</b> (⌘V su Mac) e premi <b>Invia</b>: l'email parte solo se la invii tu.</p>
+          <div class="form-actions">
+            <button class="btn btn--ghost" type="button" id="bk-edit">Modifica i dati</button>
+            <button class="btn btn--ghost" type="button" id="bk-new">Nuova prenotazione</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="reserve__aside" data-reveal="right">
+        <div class="info-card">
+          <h4>Come funziona</h4>
+          <ul>
+            <li><span>1. Compila la richiesta</span><b>2 minuti</b></li>
+            <li><span>2. Controllo disponibilità</span><b>entro 24h</b></li>
+            <li><span>3. Conferma telefonica</span><b>a cura della sala</b></li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h4>Turni di servizio</h4>
+          <ul>
+            <li><span>Pranzo &middot; Lun – Dom</span><b>12:00 – 15:00</b></li>
+            <li><span>Cena &middot; Lun – Ven</span><b>19:00 – 23:00</b></li>
+            <li><span>Cena &middot; Sabato</span><b>19:00 – 23:30</b></li>
+            <li><span>Domenica sera</span><b>Chiuso</b></li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h4>Gruppi ed eventi</h4>
+          <p>Per tavoli oltre 8 persone o per una sala privata, indica la richiesta nel campo “Richieste speciali”: ti ricontatteremo con una proposta dedicata.</p>
+          <div class="form-actions">
+            <a class="btn btn--ghost btn--sm" href="#contatti">Contatta la sala</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECENSIONI ============ -->
+<section class="section" id="recensioni">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Recensioni</p>
+      <h2 data-text="section_reviews">Cosa dicono gli <span class="italic gold-text">ospiti.</span></h2>
+      <p class="lead">Le parole di chi si è seduto al nostro tavolo. Usa le frecce, i puntini o i tasti &larr; &rarr;.</p>
+    </div>
+
+    <div class="reviews" data-reveal="zoom" id="reviews-root">
+      <div class="rev-viewport">
+        <div class="rev-track" id="rev-track" aria-live="polite"></div>
+      </div>
+      <div class="rev-controls">
+        <div class="rev-arrows">
+          <button class="rev-arrow" type="button" id="rev-prev" aria-label="Recensione precedente">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="rev-arrow" type="button" id="rev-next" aria-label="Recensione successiva">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+        <div class="dots" id="rev-dots" role="tablist" aria-label="Seleziona recensione"></div>
+      </div>
+      <p class="rev-disclaimer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        <span>Recensioni di esempio: nomi e volti sono di fantasia e non rappresentano testimonianze reali.</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATTI ============ -->
+<section class="section section--tint" id="contatti">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Contatti</p>
+      <h2 data-text="section_contacts">Dove <span class="italic gold-text">trovarci.</span></h2>
+      <p class="lead">Indirizzo, telefono, email e orari dell'Osteria del Sole. I pulsanti copiano i recapiti negli appunti; la mappa apre Google Maps.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-list" data-reveal="left">
+        <div class="contact-row">
+          <span class="contact-row__ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.3 7-11a7 7 0 10-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <span><b>Indirizzo</b><span class="val" id="val-address">Via Roma 12, 20121 Milano (MI)</span></span>
+          <button class="copy-btn" type="button" data-copy="Via Roma 12, 20121 Milano (MI)" aria-label="Copia l'indirizzo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h8"/></svg>
+          </button>
+        </div>
+        <div class="contact-row">
+          <span class="contact-row__ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 006 6L16 14l5 2v4a15 15 0 01-16-16z"/></svg></span>
+          <span><b>Telefono</b><span class="val" id="val-phone">+39 02 1234 5678</span></span>
+          <button class="copy-btn" type="button" data-copy="+39 02 1234 5678" aria-label="Copia il numero di telefono">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h8"/></svg>
+          </button>
+        </div>
+        <div class="contact-row">
+          <span class="contact-row__ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <span><b>Email</b><span class="val" id="val-email">info@osteriadelsole.it</span></span>
+          <button class="copy-btn" type="button" data-copy="info@osteriadelsole.it" aria-label="Copia l'email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h8"/></svg>
+          </button>
+        </div>
+        <div class="contact-row">
+          <span class="contact-row__ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <span><b>Orari</b><span class="val">Lun – Ven 12 – 14:30 / 19 – 23 &middot; Sab 12 – 15 / 19 – 23:30 &middot; Dom 12 – 15</span></span>
+        </div>
+        <div class="panel" style="margin-top:.2rem">
+          <h4 style="font-family:var(--serif);font-size:1.2rem;margin-bottom:.3rem">Prenota o guarda la galleria</h4>
+          <p style="color:var(--muted);font-size:.88rem">Vai direttamente al modulo di prenotazione oppure apri la galleria fotografica.</p>
+          <div class="form-actions">
+            <a class="btn btn--primary btn--sm" href="#prenota" data-magnetic>Vai alla prenotazione</a>
+            <a class="btn btn--ghost btn--sm" href="#galleria">Apri la galleria</a>
+          </div>
+          <div class="socials" style="margin-top:1.2rem" id="socials">
+            <button class="social" type="button" data-social="Instagram" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            </button>
+            <button class="social" type="button" data-social="Facebook" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 8h2V5h-2a3 3 0 00-3 3v2H9v3h2v6h3v-6h2l1-3h-3V9a1 1 0 011-1z"/></svg>
+            </button>
+            <button class="social" type="button" data-social="TripAdvisor" aria-label="TripAdvisor">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="13" r="4"/><circle cx="16" cy="13" r="4"/><path d="M4 9h16M9 6a5 5 0 016 0"/></svg>
+            </button>
+            <button class="social" type="button" data-social="WhatsApp" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.3-3.4A7.5 7.5 0 1112 20a7.4 7.4 0 01-3.6-.9z"/><path d="M9 9c.6 3 2.4 4.6 5 5.2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div data-reveal="right">
+        <div class="map" role="img" aria-label="Mappa stilizzata: posizione dell'Osteria del Sole in Via Roma 12 a Milano">
+          <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="mapbg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#111111"/><stop offset="1" stop-color="#0a0a0e"/>
+              </linearGradient>
+              <linearGradient id="river" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#1a160d"/><stop offset="1" stop-color="#100d08"/>
+              </linearGradient>
+            </defs>
+            <rect width="600" height="420" fill="url(#mapbg)"/>
+            <!-- park -->
+            <rect x="392" y="44" width="160" height="120" rx="16" fill="#141208" opacity=".85"/>
+            <!-- river -->
+            <path d="M-10 330 C 120 300, 210 372, 340 340 S 520 300, 610 328 L 610 430 L -10 430 Z" fill="url(#river)"/>
+            <!-- road grid -->
+            <g stroke="#242015" stroke-width="10" opacity=".9">
+              <path d="M0 150h600M0 236h600M120 0v420M300 0v420M470 0v420"/>
+            </g>
+            <g stroke="#3a3220" stroke-width="4" opacity=".8">
+              <path d="M0 110h600M0 196h600M0 280h600M60 0v420M200 0v420M360 0v420M540 0v420"/>
+            </g>
+            <g stroke="#262217" stroke-width="2">
+              <path d="M20 60h120M20 78h90M340 120h130M340 138h100M60 300h150M420 240h140"/>
+            </g>
+            <!-- blocks -->
+            <g fill="#1a1a1a" opacity=".9">
+              <rect x="20" y="176" width="86" height="46" rx="6"/>
+              <rect x="216" y="60" width="70" height="40" rx="6"/>
+              <rect x="486" y="176" width="98" height="46" rx="6"/>
+              <rect x="216" y="256" width="70" height="60" rx="6"/>
+              <rect x="486" y="60" width="98" height="60" rx="6"/>
+            </g>
+            <!-- pin glow -->
+            <circle cx="300" cy="196" r="46" fill="#c8a24c" opacity=".14"/>
+            <circle cx="300" cy="196" r="26" fill="#c8a24c" opacity=".2"/>
+            <path d="M300 168c-13 0-23 10-23 23 0 17 23 36 23 36s23-19 23-36c0-13-10-23-23-23z" fill="#e7cf95"/>
+            <circle cx="300" cy="191" r="8" fill="#0a0a0e"/>
+            <text x="300" y="248" text-anchor="middle" fill="#e7cf95" font-family="Georgia,serif" font-size="17" letter-spacing="2">OSTERIA DEL SOLE</text>
+          </svg>
+          <span class="chip map__badge"><i aria-hidden="true"></i>Come raggiungerci</span>
+          <div class="map__foot">
+            <p><strong style="color:var(--ivory);font-weight:500">Via Roma 12, 20121 Milano.</strong> A 2 minuti dalla fermata della metro.</p>
+            <button class="btn btn--ghost btn--sm" type="button" id="map-copy">Copia indirizzo</button>
+            <a class="btn btn--ghost btn--sm" href="https://www.google.com/maps/search/?api=1&amp;query=Via%20Roma%2012%2C%2020121%20Milano%20MI%2C%20Italia" target="_blank" rel="noopener noreferrer">Apri in Google Maps</a>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:1.2rem">
+          <h4 style="font-family:var(--serif);font-size:1.25rem;margin-bottom:.3rem">Scrivici</h4>
+          <p style="color:var(--muted);font-size:.9rem;margin-bottom:1rem">Scrivi il messaggio: il sito prepara l'email con i tuoi dati. La controlli e la invii dal tuo Gmail alla casella del ristorante.</p>
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="ct-name">Nome <span class="req" aria-hidden="true">*</span></label>
+                <input id="ct-name" name="name" type="text" autocomplete="name" placeholder="Mario Rossi" aria-describedby="err-ct-name" required />
+                <span class="err" id="err-ct-name" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="ct-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="ct-email" name="email" type="email" autocomplete="email" placeholder="mario.rossi@email.it" aria-describedby="err-ct-email" required />
+                <span class="err" id="err-ct-email" role="alert"></span>
+              </div>
+              <div class="field field--full">
+                <label for="ct-subject">Oggetto <span class="req" aria-hidden="true">*</span></label>
+                <input id="ct-subject" name="subject" type="text" maxlength="120" placeholder="Informazioni, evento privato, collaborazione…" aria-describedby="err-ct-subject" required />
+                <span class="err" id="err-ct-subject" role="alert"></span>
+              </div>
+              <div class="field field--full">
+                <label for="ct-message">Messaggio <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="ct-message" name="message" rows="4" maxlength="1200" placeholder="Scrivi qui il tuo messaggio…" aria-describedby="err-ct-message" required></textarea>
+                <span class="err" id="err-ct-message" role="alert"></span>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn--primary" type="submit" id="ct-submit">Genera email
+                <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <p class="booking-error" id="contact-error" role="alert"></p>
+            <p class="form-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.2 8.3-8 9-4.8-.7-8-4.5-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+              <span>Nessun dato viene inviato a un server: l'email viene composta nel tuo browser e la invii tu da Gmail.</span>
+            </p>
+          </form>
+
+          <div class="mail-result" id="contact-result" hidden aria-live="polite">
+            <h4>Il messaggio è pronto</h4>
+            <p class="mail-result__lead">Controlla il testo, copialo e invialo dal tuo Gmail. Il ristorante ti risponde all'indirizzo che hai indicato.</p>
+            <div class="form-grid mail-preview">
+              <div class="field field--full">
+                <label for="ct-to">Destinatario</label>
+                <input id="ct-to" type="email" readonly />
+              </div>
+              <div class="field field--full">
+                <label for="ct-mail-subject">Oggetto</label>
+                <input id="ct-mail-subject" type="text" maxlength="180" />
+              </div>
+              <div class="field field--full">
+                <label for="ct-mail-body">Testo dell'email <span class="mail-preview__hint">(modificabile)</span></label>
+                <textarea id="ct-mail-body" rows="14" spellcheck="true"></textarea>
+              </div>
+            </div>
+            <div class="form-actions mail-actions">
+              <button class="btn btn--primary" type="button" id="ct-copy">Copia email</button>
+              <button class="btn btn--primary" type="button" id="ct-gmail">Apri Gmail
+                <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <div class="form-actions mail-actions mail-actions--secondary">
+              <button class="btn btn--ghost" type="button" id="ct-copy-subject">Copia oggetto</button>
+              <button class="btn btn--ghost" type="button" id="ct-copy-body">Copia testo</button>
+              <button class="btn btn--ghost" type="button" id="ct-new">Scrivi un altro messaggio</button>
+            </div>
+            <p class="form-note" id="ct-hint">Dopo «Apri Gmail» incolla il testo con <b>Ctrl+V</b> (⌘V su Mac) e premi <b>Invia</b>: l'email parte solo se la invii tu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel hours" id="hours" data-reveal>
+      <div class="hours__head">
+        <div>
+          <p class="eyebrow">Orari di apertura</p>
+          <h3 class="hours__title">Scegli un giorno per vedere i turni di servizio</h3>
+          <p class="hours__sub">Seleziona un giorno con il mouse, il tocco o i tasti freccia per leggerne gli orari. Lo stato di apertura viene calcolato in tempo reale sull'orario del tuo dispositivo.</p>
+        </div>
+        <div class="hours__live">
+          <span class="hours__status" id="hours-status" data-state="closed" role="status" aria-live="polite"></span>
+          <span class="hours__clock" id="hours-clock"></span>
+        </div>
+      </div>
+      <div class="hours-days" id="hours-days" role="tablist" aria-label="Giorni della settimana"></div>
+      <div class="hours-panel" id="hours-panel" role="tabpanel" aria-live="polite" tabindex="0"></div>
+      <p class="hours__note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        <span id="hours-note-text">Orari dell'Osteria del Sole: nei giorni festivi possono variare. Lo stato di apertura è calcolato dall'orario del tuo dispositivo.</span>
+      </p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <a class="brand" href="#home" aria-label="Osteria del Sole, torna all'inizio">
+        <span class="brand__mark" aria-hidden="true">O</span>
+        <span><span class="brand__name">Osteria del Sole</span><span class="brand__sub">Cucina italiana · dal 1998</span></span>
+      </a>
+      <p class="footer__desc" data-text="footer_note">Cucina italiana di famiglia: pasta fresca ogni mattina, secondi alla brace, dolci della casa e vini locali. Milano, dal 1998.</p>
+      <div class="socials" style="margin-top:1.4rem">
+        <button class="social" type="button" data-social="Instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </button>
+        <button class="social" type="button" data-social="Facebook" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 8h2V5h-2a3 3 0 00-3 3v2H9v3h2v6h3v-6h2l1-3h-3V9a1 1 0 011-1z"/></svg>
+        </button>
+        <button class="social" type="button" data-social="TripAdvisor" aria-label="TripAdvisor">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="13" r="4"/><circle cx="16" cy="13" r="4"/><path d="M4 9h16M9 6a5 5 0 016 0"/></svg>
+        </button>
+        <button class="social" type="button" data-social="WhatsApp" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.3-3.4A7.5 7.5 0 1112 20a7.4 7.4 0 01-3.6-.9z"/><path d="M9 9c.6 3 2.4 4.6 5 5.2"/></svg>
+        </button>
+      </div>
+    </div>
+    <div>
+      <h4>Sezioni</h4>
+      <nav class="footer__links" aria-label="Collegamenti alle sezioni">
+        <a href="#home">Home</a>
+        <a href="#esperienza">Esperienza</a>
+        <a href="#menu">Menu</a>
+        <a href="#bar">Bar in 3D</a>
+        <a href="#galleria">Galleria</a>
+        <a href="#recensioni">Recensioni</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </div>
+    <div>
+      <h4>Informazioni</h4>
+      <nav class="footer__links" aria-label="Informazioni">
+        <a href="#prenota">Prenota un tavolo</a>
+        <a href="#menu">Carta dei piatti</a>
+        <a href="#esperienza">Le occasioni</a>
+      </nav>
+    </div>
+    <div>
+      <h4>Contatti</h4>
+      <div class="footer__contact">
+        <span id="footer-address">Via Roma 12, 20121 Milano (MI)</span>
+        <span id="footer-phone">+39 02 1234 5678</span>
+        <span id="footer-email">info@osteriadelsole.it</span>
+        <span id="footer-hours">Lun – Sab &middot; orari aggiornati</span>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>&copy; <span id="year">2026</span> Osteria del Sole. Tutti i diritti riservati.</span>
+    <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+      <button class="to-top" type="button" id="to-top">
+        Torna all'inizio
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ OVERLAYS ============ -->
+<div class="overlay" id="dish-overlay" role="dialog" aria-modal="true" aria-labelledby="dish-title">
+  <div class="modal">
+    <button class="close-x" type="button" data-close="dish-overlay" aria-label="Chiudi la scheda del piatto">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal__media"><img id="dish-img" alt="" decoding="async" /><span class="modal__price" id="dish-price"></span></div>
+    <div class="modal__body">
+      <p class="eyebrow" id="dish-cat"></p>
+      <h3 id="dish-title"></h3>
+      <p id="dish-desc"></p>
+      <div class="spec" id="dish-spec"></div>
+      <div class="form-actions">
+        <a class="btn btn--primary btn--sm" href="#prenota" data-close="dish-overlay">Prenota un tavolo</a>
+        <button class="btn btn--ghost btn--sm" type="button" data-close="dish-overlay">Chiudi</button>
+      </div>
+      <p class="form-note" style="border-top:0;padding-top:.6rem">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        <span>Scheda del piatto: prezzo e dettagli come indicati nel menu.</span>
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="exp-overlay" role="dialog" aria-modal="true" aria-labelledby="exp-title">
+  <div class="modal">
+    <button class="close-x" type="button" data-close="exp-overlay" aria-label="Chiudi i dettagli dell'esperienza">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal__media"><img id="exp-img" alt="" decoding="async" /></div>
+    <div class="modal__body">
+      <p class="eyebrow" id="exp-kicker"></p>
+      <h3 id="exp-title"></h3>
+      <p id="exp-desc"></p>
+      <div class="spec" id="exp-spec"></div>
+      <ul class="card3d__more" style="max-height:none;opacity:1" id="exp-list"></ul>
+      <div class="form-actions">
+        <a class="btn btn--primary btn--sm" href="#prenota" data-close="exp-overlay">Prenota un tavolo</a>
+        <button class="btn btn--ghost btn--sm" type="button" data-close="exp-overlay">Chiudi</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galleria fotografica">
+  <div class="lightbox__bar">
+    <span class="lightbox__count" id="lb-count"></span>
+    <button class="close-x" type="button" id="lb-close" aria-label="Chiudi la galleria" style="position:static">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="lightbox__stage">
+    <button class="lb-nav lb-prev" type="button" id="lb-prev" aria-label="Fotografia precedente">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <img id="lb-img" alt="" decoding="async" />
+    <button class="lb-nav lb-next" type="button" id="lb-next" aria-label="Fotografia successiva">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <p class="lightbox__cap" id="lb-cap"></p>
+</div>
+
+<div class="toast-wrap" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+<!-- ============ PWA: invito installazione + aggiornamento ============ -->
+<div class="pwa-prompt" id="pwa-install" hidden>
+  <img class="pwa-prompt__icon" src="/icons/icon-192.png" alt="" width="44" height="44" />
+  <div class="pwa-prompt__copy">
+    <strong>Installa Osteria del Sole</strong>
+    <span>Apri il sito come app, anche senza browser.</span>
+  </div>
+  <div class="pwa-prompt__actions">
+    <button class="pwa-btn pwa-btn--primary" type="button" id="pwa-install-accept">Installa</button>
+    <button class="pwa-btn" type="button" id="pwa-install-dismiss" aria-label="Non ora">Non ora</button>
+  </div>
+</div>
+
+<div class="pwa-update" id="pwa-update" role="status" aria-live="polite" hidden>
+  <span>È disponibile una nuova versione del sito.</span>
+  <button class="pwa-btn pwa-btn--primary" type="button" id="pwa-update-accept">Aggiorna</button>
+  <button class="pwa-btn" type="button" id="pwa-update-dismiss" aria-label="Chiudi">Dopo</button>
+</div>
+
+<script src="/config.js"></script>
+<script src="/assets/js/chatbot-config.js?v=2"></script>
+<script src="/assets/js/content.js?v=2"></script>
+<script src="/assets/js/email.js?v=2"></script>
+<script src="/assets/js/drink-model.js?v=2"></script>
+<script src="/assets/js/app.js?v=2" defer></script>
+<script src="/assets/js/pwa.js?v=2" defer></script>
+<script src="/assets/js/chatbot.js?v=2" defer></script>
+</body>
+</html>

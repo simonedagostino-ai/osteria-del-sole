@@ -1,0 +1,904 @@
+{
+  "version": "1",
+  "updated_at": "2026-12-29T12:00:00Z",
+  "settings": {
+    "id": 1,
+    "name": "Osteria del Sole",
+    "tagline": "Cucina italiana · dal 1998",
+    "description": "Pasta fresca ogni mattina, ingredienti di stagione e ricette di famiglia. Un'osteria calda nel cuore di Milano.",
+    "hero_image_url": "/images/interno.jpg",
+    "hero_image_alt": "Sala dell'Osteria del Sole con tavoli in legno e luce calda",
+    "address": "Via Roma 12, 20121 Milano (MI)",
+    "phone": "+39 02 1234 5678",
+    "email": "info@osteriadelsole.it",
+    "hours": [
+      {
+        "day": 0,
+        "services": [
+          [
+            "Pranzo",
+            "12:00",
+            "15:00"
+          ]
+        ]
+      },
+      {
+        "day": 1,
+        "services": [
+          [
+            "Pranzo",
+            "12:00",
+            "14:30"
+          ],
+          [
+            "Cena",
+            "19:00",
+            "23:00"
+          ]
+        ]
+      },
+      {
+        "day": 2,
+        "services": [
+          [
+            "Pranzo",
+            "12:00",
+            "14:30"
+          ],
+          [
+            "Cena",
+            "19:00",
+            "23:00"
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "services": [
+          [
+            "Pranzo",
+            "12:00",
+            "14:30"
+          ],
+          [
+            "Cena",
+            "19:00",
+            "23:00"
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "services": [
+          [
+            "Pranzo",
+            "12:00",
+            "14:30"
+          ],
+          [
+            "Cena",
+            "19:00",
+            "23:00"
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "services": [
+          [
+            "Pranzo",
+            "12:00",
+            "14:30"
+          ],
+          [
+            "Cena",
+            "19:00",
+            "23:00"
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "services": [
+          [
+            "Pranzo",
+            "12:00",
+            "15:00"
+          ],
+          [
+            "Cena",
+            "19:00",
+            "23:30"
+          ]
+        ]
+      }
+    ],
+    "hours_summary": "Lun – Sab · orari aggiornati dal ristorante",
+    "hours_note": "Orari dell'Osteria del Sole: nei giorni festivi possono variare. Lo stato di apertura è calcolato dall'orario del tuo dispositivo.",
+    "reservation_email": "info@osteriadelsole.it",
+    "hero_3d": "rings"
+  },
+  "categories": [
+    {
+      "id": "c1",
+      "slug": "antipasti",
+      "label": "Antipasti",
+      "sort_order": 1
+    },
+    {
+      "id": "c2",
+      "slug": "primi",
+      "label": "Primi",
+      "sort_order": 2
+    },
+    {
+      "id": "c3",
+      "slug": "secondi",
+      "label": "Secondi",
+      "sort_order": 3
+    },
+    {
+      "id": "c4",
+      "slug": "dolci",
+      "label": "Dolci",
+      "sort_order": 4
+    },
+    {
+      "id": "c5",
+      "slug": "bevande",
+      "label": "Bevande",
+      "sort_order": 5
+    },
+    {
+      "id": "c6",
+      "slug": "cocktail",
+      "label": "Aperitivi",
+      "sort_order": 6
+    }
+  ],
+  "dishes": [
+    {
+      "id": "d1",
+      "category_id": "c1",
+      "name": "Bruschette miste",
+      "description": "Pane tostato, pomodoro, olive e olio nuovo.",
+      "price": 9,
+      "image_url": "/images/bruschette.jpg",
+      "tags": [
+        "Vegetariano",
+        "Da condividere"
+      ],
+      "allergens": [
+        "Glutine"
+      ],
+      "ingredients": [
+        "Pane casereccio",
+        "Pomodoro",
+        "Olive",
+        "Olio extravergine"
+      ],
+      "note": "",
+      "sort_order": 1,
+      "is_active": 1
+    },
+    {
+      "id": "d2",
+      "category_id": "c1",
+      "name": "Caprese di bufala",
+      "description": "Mozzarella di bufala, pomodoro e basilico fresco.",
+      "price": 12,
+      "image_url": "/images/caprese.jpg",
+      "tags": [
+        "Vegetariano",
+        "Fresco"
+      ],
+      "allergens": [
+        "Latte"
+      ],
+      "ingredients": [
+        "Mozzarella di bufala",
+        "Pomodoro",
+        "Basilico",
+        "Olio extravergine"
+      ],
+      "note": "",
+      "sort_order": 2,
+      "is_active": 1
+    },
+    {
+      "id": "d3",
+      "category_id": "c1",
+      "name": "Tagliere della casa",
+      "description": "Formaggi e salumi selezionati, miele e noci.",
+      "price": 13,
+      "image_url": "/images/tagliere.jpg",
+      "tags": [
+        "Da condividere",
+        "Produttori locali"
+      ],
+      "allergens": [
+        "Latte",
+        "Frutta a guscio"
+      ],
+      "ingredients": [
+        "Formaggi stagionati",
+        "Salumi",
+        "Miele",
+        "Noci"
+      ],
+      "note": "",
+      "sort_order": 3,
+      "is_active": 1
+    },
+    {
+      "id": "d4",
+      "category_id": "c2",
+      "name": "Tagliatelle al ragù",
+      "description": "Pasta fresca, ragù di manzo cotto 8 ore.",
+      "price": 14,
+      "image_url": "/images/hero-pasta.jpg",
+      "tags": [
+        "Signature",
+        "Pasta fresca"
+      ],
+      "allergens": [
+        "Glutine",
+        "Uova",
+        "Latte"
+      ],
+      "ingredients": [
+        "Sfoglia fresca all'uovo",
+        "Ragù di manzo",
+        "Parmigiano 24 mesi",
+        "Basilico"
+      ],
+      "note": "Il piatto simbolo della casa.",
+      "sort_order": 4,
+      "is_active": 1
+    },
+    {
+      "id": "d5",
+      "category_id": "c2",
+      "name": "Ravioli ricotta e spinaci",
+      "description": "Burro, salvia e parmigiano 24 mesi.",
+      "price": 15,
+      "image_url": "/images/sfoglia.jpg",
+      "tags": [
+        "Pasta fresca",
+        "Fatto a mano"
+      ],
+      "allergens": [
+        "Glutine",
+        "Uova",
+        "Latte"
+      ],
+      "ingredients": [
+        "Ricotta",
+        "Spinaci",
+        "Burro",
+        "Salvia",
+        "Parmigiano"
+      ],
+      "note": "",
+      "sort_order": 5,
+      "is_active": 1
+    },
+    {
+      "id": "d6",
+      "category_id": "c2",
+      "name": "Gnocchi al pomodoro",
+      "description": "Gnocchi di patate fatti a mano, basilico fresco.",
+      "price": 13,
+      "image_url": "/images/gnocchi.jpg",
+      "tags": [
+        "Vegetariano",
+        "Fatto a mano"
+      ],
+      "allergens": [
+        "Glutine",
+        "Uova",
+        "Latte"
+      ],
+      "ingredients": [
+        "Patate",
+        "Farina",
+        "Pomodoro",
+        "Basilico"
+      ],
+      "note": "",
+      "sort_order": 6,
+      "is_active": 1
+    },
+    {
+      "id": "d7",
+      "category_id": "c3",
+      "name": "Grigliata mista",
+      "description": "Carni alla brace e verdure grigliate.",
+      "price": 22,
+      "image_url": "/images/grigliata.jpg",
+      "tags": [
+        "Alla brace",
+        "Signature"
+      ],
+      "allergens": [
+        "Nessuno dichiarato"
+      ],
+      "ingredients": [
+        "Carni miste",
+        "Verdure di stagione",
+        "Olio extravergine"
+      ],
+      "note": "",
+      "sort_order": 7,
+      "is_active": 1
+    },
+    {
+      "id": "d8",
+      "category_id": "c3",
+      "name": "Pollo al forno",
+      "description": "Patate al rosmarino e verdure di stagione.",
+      "price": 19,
+      "image_url": "/images/pollo.jpg",
+      "tags": [
+        "Al forno",
+        "Cotto a puntino"
+      ],
+      "allergens": [
+        "Nessuno dichiarato"
+      ],
+      "ingredients": [
+        "Pollo ruspante",
+        "Patate",
+        "Rosmarino",
+        "Verdure"
+      ],
+      "note": "",
+      "sort_order": 8,
+      "is_active": 1
+    },
+    {
+      "id": "d9",
+      "category_id": "c3",
+      "name": "Orata al forno",
+      "description": "Finocchietto, limone e olio alle erbe.",
+      "price": 18,
+      "image_url": "/images/orata.jpg",
+      "tags": [
+        "Pesce",
+        "Leggero"
+      ],
+      "allergens": [
+        "Pesce"
+      ],
+      "ingredients": [
+        "Orata",
+        "Finocchietto",
+        "Limone",
+        "Olio alle erbe"
+      ],
+      "note": "",
+      "sort_order": 9,
+      "is_active": 1
+    },
+    {
+      "id": "d10",
+      "category_id": "c4",
+      "name": "Tiramisù della casa",
+      "description": "Mascarpone, caffè e cacao amaro.",
+      "price": 8,
+      "image_url": "/images/tiramisu.jpg",
+      "tags": [
+        "Dolce della casa",
+        "Al cucchiaio"
+      ],
+      "allergens": [
+        "Glutine",
+        "Uova",
+        "Latte"
+      ],
+      "ingredients": [
+        "Savoiardi",
+        "Mascarpone",
+        "Caffè",
+        "Cacao amaro"
+      ],
+      "note": "Ricetta di famiglia da tre generazioni.",
+      "sort_order": 10,
+      "is_active": 1
+    },
+    {
+      "id": "d11",
+      "category_id": "c4",
+      "name": "Panna cotta",
+      "description": "Coulis di frutti di bosco.",
+      "price": 7,
+      "image_url": "/images/pannacotta.jpg",
+      "tags": [
+        "Al cucchiaio",
+        "Freddo"
+      ],
+      "allergens": [
+        "Latte"
+      ],
+      "ingredients": [
+        "Panna",
+        "Zucchero",
+        "Frutti di bosco"
+      ],
+      "note": "",
+      "sort_order": 11,
+      "is_active": 1
+    },
+    {
+      "id": "d12",
+      "category_id": "c4",
+      "name": "Crostata alla marmellata",
+      "description": "Fatta a mano, marmellata di stagione.",
+      "price": 7,
+      "image_url": "/images/crostata.jpg",
+      "tags": [
+        "Fatta in casa",
+        "Classico"
+      ],
+      "allergens": [
+        "Glutine",
+        "Uova",
+        "Latte"
+      ],
+      "ingredients": [
+        "Pasta frolla",
+        "Marmellata di stagione"
+      ],
+      "note": "",
+      "sort_order": 12,
+      "is_active": 1
+    },
+    {
+      "id": "d13",
+      "category_id": "c5",
+      "name": "Vino della casa (calice)",
+      "description": "Selezione di vini rossi e bianchi locali.",
+      "price": 6,
+      "image_url": "/images/calice.jpg",
+      "tags": [
+        "Cantina",
+        "Calice"
+      ],
+      "allergens": [
+        "Solfiti"
+      ],
+      "ingredients": [
+        "Vino della casa"
+      ],
+      "note": "",
+      "sort_order": 13,
+      "is_active": 1
+    },
+    {
+      "id": "d14",
+      "category_id": "c5",
+      "name": "Acqua e bibite",
+      "description": "In bottiglia o lattina.",
+      "price": 4,
+      "image_url": "/images/tavolo.jpg",
+      "tags": [
+        "Analcolico"
+      ],
+      "allergens": [
+        "Nessuno dichiarato"
+      ],
+      "ingredients": [
+        "Acqua",
+        "Bibite"
+      ],
+      "note": "",
+      "sort_order": 14,
+      "is_active": 1
+    },
+    {
+      "id": "d15",
+      "category_id": "c5",
+      "name": "Caffè",
+      "description": "Espresso, cappuccino e decaffeinato.",
+      "price": 3,
+      "image_url": "/images/caffe.jpg",
+      "tags": [
+        "Classico"
+      ],
+      "allergens": [
+        "Nessuno dichiarato"
+      ],
+      "ingredients": [
+        "Caffè"
+      ],
+      "note": "",
+      "sort_order": 15,
+      "is_active": 1
+    },
+    {
+      "id": "d16",
+      "category_id": "c6",
+      "name": "Spritz del Sole",
+      "description": "Spritz, arancia fresca e un rametto di rosmarino.",
+      "price": 7,
+      "image_url": "/images/spritz.jpg",
+      "tags": [
+        "Fresco",
+        "Aperitivo"
+      ],
+      "allergens": [
+        "Solfiti"
+      ],
+      "ingredients": [
+        "Spritz",
+        "Arancia",
+        "Rosmarino"
+      ],
+      "note": "Leggero e agrumato, l'aperitivo della casa.",
+      "sort_order": 16,
+      "is_active": 1,
+      "model_glass": "highball",
+      "model_garnish": "wheel",
+      "model_ice": "cubes",
+      "model_color": "#f08a24",
+      "abv": "11%",
+      "bar_3d": 1
+    },
+    {
+      "id": "d17",
+      "category_id": "c6",
+      "name": "Negroni della casa",
+      "description": "Gin, vermouth rosso e bitter in parti uguali.",
+      "price": 8,
+      "image_url": "/images/negroni.jpg",
+      "tags": [
+        "Amaro",
+        "Classico"
+      ],
+      "allergens": [
+        "Solfiti"
+      ],
+      "ingredients": [
+        "Gin",
+        "Vermouth rosso",
+        "Bitter"
+      ],
+      "note": "Amaro, deciso, con un finale lungo.",
+      "sort_order": 17,
+      "is_active": 1,
+      "model_glass": "rocks",
+      "model_garnish": "wheel",
+      "model_ice": "big",
+      "model_color": "#a3391b",
+      "abv": "24%",
+      "bar_3d": 1
+    },
+    {
+      "id": "d18",
+      "category_id": "c6",
+      "name": "Americano",
+      "description": "Vermouth rosso, bitter e soda, con scorza d'arancia.",
+      "price": 7,
+      "image_url": "/images/americano.jpg",
+      "tags": [
+        "Amaro",
+        "Fresco"
+      ],
+      "allergens": [
+        "Solfiti"
+      ],
+      "ingredients": [
+        "Vermouth rosso",
+        "Bitter",
+        "Soda",
+        "Arancia"
+      ],
+      "note": "",
+      "sort_order": 18,
+      "is_active": 1,
+      "model_glass": "highball",
+      "model_garnish": "peel",
+      "model_ice": "cubes",
+      "model_color": "#c14a25",
+      "abv": "11%",
+      "bar_3d": 1
+    },
+    {
+      "id": "d19",
+      "category_id": "c6",
+      "name": "Bellini",
+      "description": "Prosecco e pesca bianca fresca.",
+      "price": 8,
+      "image_url": "/images/bellini.jpg",
+      "tags": [
+        "Fruttato",
+        "Bollicine"
+      ],
+      "allergens": [
+        "Solfiti"
+      ],
+      "ingredients": [
+        "Prosecco",
+        "Pesca bianca"
+      ],
+      "note": "Dolce e fresco, per iniziare la serata.",
+      "sort_order": 19,
+      "is_active": 1,
+      "model_glass": "flute",
+      "model_garnish": "none",
+      "model_ice": "none",
+      "model_color": "#f1a05b",
+      "abv": "8%",
+      "bar_3d": 1
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g1",
+      "image_url": "/images/interno.jpg",
+      "caption": "La sala",
+      "alt": "Sala dell'Osteria del Sole con tavoli in legno e luce calda",
+      "layout": "g-1",
+      "sort_order": 1,
+      "sub": "La sala"
+    },
+    {
+      "id": "g2",
+      "image_url": "/images/hero-pasta.jpg",
+      "caption": "Tagliatelle al ragù",
+      "alt": "Tagliatelle fresche con ragù, parmigiano e basilico",
+      "layout": "g-3",
+      "sort_order": 2,
+      "sub": "Primi"
+    },
+    {
+      "id": "g3",
+      "image_url": "/images/tiramisu.jpg",
+      "caption": "Tiramisù della casa",
+      "alt": "Fetta di tiramisù con cacao amaro",
+      "layout": "g-2",
+      "sort_order": 3,
+      "sub": "Dolci"
+    },
+    {
+      "id": "g4",
+      "image_url": "/images/calice.jpg",
+      "caption": "Calice di rosso",
+      "alt": "Calice di vino rosso accanto a una candela accesa",
+      "layout": "g-4",
+      "sort_order": 4,
+      "sub": "Cantina"
+    },
+    {
+      "id": "g5",
+      "image_url": "/images/grigliata.jpg",
+      "caption": "Grigliata mista",
+      "alt": "Grigliata mista di carne e verdure alla brace",
+      "layout": "g-4",
+      "sort_order": 5,
+      "sub": "Secondi"
+    },
+    {
+      "id": "g6",
+      "image_url": "/images/bruschette.jpg",
+      "caption": "Bruschette al pomodoro",
+      "alt": "Bruschette con pomodoro, mozzarella e basilico su tagliere di legno",
+      "layout": "g-2",
+      "sort_order": 6,
+      "sub": "Antipasti"
+    },
+    {
+      "id": "g7",
+      "image_url": "/images/risotto.jpg",
+      "caption": "Risotto ai funghi",
+      "alt": "Risotto ai funghi su piatto nero",
+      "layout": "g-3",
+      "sort_order": 7,
+      "sub": "Primi"
+    },
+    {
+      "id": "g8",
+      "image_url": "/images/tavolo.jpg",
+      "caption": "Tavolo a lume di candela",
+      "alt": "Tavolo apparecchiato con calici e candele accese",
+      "layout": "g-4",
+      "sort_order": 8,
+      "sub": "La sala"
+    },
+    {
+      "id": "g9",
+      "image_url": "/images/chef.jpg",
+      "caption": "Marco Bianchi",
+      "alt": "Lo chef Marco Bianchi in cucina",
+      "layout": "g-4",
+      "sort_order": 9,
+      "sub": "La cucina"
+    },
+    {
+      "id": "g10",
+      "image_url": "/images/fiamma.jpg",
+      "caption": "Fiamma e brace",
+      "alt": "Fiamma alta dalla brace in cucina",
+      "layout": "g-5",
+      "sort_order": 10,
+      "sub": "La brace"
+    },
+    {
+      "id": "g11",
+      "image_url": "/images/dolce.jpg",
+      "caption": "Tiramisù al cucchiaio",
+      "alt": "Tiramisù servito al cucchiaio",
+      "layout": "g-4",
+      "sort_order": 11,
+      "sub": "Dolci"
+    },
+    {
+      "id": "g12",
+      "image_url": "/images/cantina.jpg",
+      "caption": "La nostra cantina",
+      "alt": "Bottiglie di vino rosso nella cantina del ristorante",
+      "layout": "g-4",
+      "sort_order": 12,
+      "sub": "Cantina"
+    },
+    {
+      "id": "g13",
+      "image_url": "/images/sfoglia.jpg",
+      "caption": "Sfoglia fatta a mano",
+      "alt": "Sfoglia fresca tirata a mano in cucina",
+      "layout": "g-4",
+      "sort_order": 13,
+      "sub": "La cucina"
+    },
+    {
+      "id": "g14",
+      "image_url": "/images/cena.jpg",
+      "caption": "Cena privata",
+      "alt": "Tavolo apparecchiato con candele in una sala scura",
+      "layout": "g-4",
+      "sort_order": 14,
+      "sub": "Eventi"
+    },
+    {
+      "id": "g15",
+      "image_url": "/images/bottiglia.jpg",
+      "caption": "Il rosso della casa",
+      "alt": "Bottiglia e calice di vino rosso su fondo scuro",
+      "layout": "g-5",
+      "sort_order": 15,
+      "sub": "Cantina"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "e1",
+      "title": "La cucina",
+      "kicker": "Esperienza 01",
+      "description": "Il cuore dell'Osteria: pasta fresca tirata ogni mattina, ragù cotti lentamente e ricette di famiglia. Lo chef Marco Bianchi sceglie pochi ingredienti, di stagione, e lascia che sia il gusto a parlare.",
+      "image_url": "/images/sfoglia.jpg",
+      "alt": "Sfoglia fresca tirata a mano in cucina",
+      "specs": [
+        "Pasta fresca ogni giorno",
+        "Ragù cotto 8 ore",
+        "Dolci della casa"
+      ],
+      "bullets": [
+        "Tagliatelle al ragù, il piatto simbolo",
+        "Ravioli chiusi a mano uno a uno",
+        "Tiramisù di famiglia da tre generazioni",
+        "Menù che cambia con le stagioni"
+      ],
+      "sort_order": 1
+    },
+    {
+      "id": "e2",
+      "title": "La sala",
+      "kicker": "Esperienza 02",
+      "description": "Luci calde, tavoli in legno e un'atmosfera accogliente a due passi dal centro di Milano. Una sala pensata per stare insieme: pranzi in famiglia, cene tra amici e piccole celebrazioni.",
+      "image_url": "/images/tavolo.jpg",
+      "alt": "Tavolo apparecchiato con calici e candele nella sala dell'Osteria del Sole",
+      "specs": [
+        "Sala fino a 30 ospiti",
+        "Cantina con vini locali",
+        "Servizio attento e discreto"
+      ],
+      "bullets": [
+        "Tavoli in legno e luci calde",
+        "Calici e vini della cantina",
+        "Produttori locali selezionati",
+        "A due minuti dalla fermata della metro"
+      ],
+      "sort_order": 2
+    },
+    {
+      "id": "e3",
+      "title": "Le occasioni",
+      "kicker": "Esperienza 03",
+      "description": "Cene private, compleanni, anniversari e cene aziendali. Costruiamo il menù insieme a te, con i piatti della casa e la sala riservata solo per la vostra tavolata.",
+      "image_url": "/images/cena.jpg",
+      "alt": "Tavolo apparecchiato con candele per una cena privata",
+      "specs": [
+        "Sala riservata fino a 30 ospiti",
+        "Menù su misura con lo chef",
+        "Orari e allestimento flessibili"
+      ],
+      "bullets": [
+        "Cene private tra amici e in famiglia",
+        "Compleanni e anniversari con torta della casa",
+        "Cene aziendali con menù fissi",
+        "Fatturazione elettronica disponibile"
+      ],
+      "sort_order": 3
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "name": "Giulia R.",
+      "role": "Cliente",
+      "stars": 5,
+      "text": "La pasta fatta a mano è la migliore che abbia mai assaggiato fuori dall'Italia. Un posto che sembra casa.",
+      "avatar_url": "/images/avatar-1.jpg",
+      "link": "",
+      "link_label": "",
+      "alt": "Ritratto di Giulia R.",
+      "sort_order": 1,
+      "is_active": 1
+    },
+    {
+      "id": "r2",
+      "name": "Marco B.",
+      "role": "Cliente",
+      "stars": 5,
+      "text": "Le tagliatelle al ragù sono un ricordo che porterò a lungo. Servizio attento e sala calda.",
+      "avatar_url": "/images/avatar-2.jpg",
+      "link": "",
+      "link_label": "",
+      "alt": "Ritratto di Marco B.",
+      "sort_order": 2,
+      "is_active": 1
+    },
+    {
+      "id": "r3",
+      "name": "Elena F.",
+      "role": "Cliente",
+      "stars": 5,
+      "text": "Abbiamo organizzato una cena privata: discrezione, piatti curati e un tiramisù indimenticabile.",
+      "avatar_url": "/images/avatar-3.jpg",
+      "link": "",
+      "link_label": "",
+      "alt": "Ritratto di Elena F.",
+      "sort_order": 3,
+      "is_active": 1
+    },
+    {
+      "id": "r4",
+      "name": "Davide S.",
+      "role": "Cliente",
+      "stars": 5,
+      "text": "Ingredienti di stagione e una cantina scelta bene. Perfetto per un anniversario.",
+      "avatar_url": "/images/avatar-4.jpg",
+      "link": "",
+      "link_label": "",
+      "alt": "Ritratto di Davide S.",
+      "sort_order": 4,
+      "is_active": 1
+    }
+  ],
+  "texts": {
+    "hero_title_1": "La tradizione,",
+    "hero_title_2": "*ogni giorno.*",
+    "hero_sub": "Pasta fresca ogni mattina, ingredienti di stagione e ricette di famiglia. Un'osteria calda nel cuore di Milano, dove ogni piatto racconta una storia.",
+    "hero_chip": "La sala",
+    "cta_primary": "Prenota un tavolo",
+    "cta_secondary": "Scopri il menu",
+    "section_experience": "Tre modi per vivere *l'Osteria.*",
+    "section_menu": "I nostri *piatti.*",
+    "section_bar": "Gli aperitivi, *in 3D.*",
+    "section_gallery": "La nostra *atmosfera.*",
+    "section_reservation": "Prenota il tuo *tavolo.*",
+    "section_reviews": "Cosa dicono gli *ospiti.*",
+    "section_contacts": "Dove *trovarci.*",
+    "footer_note": "Cucina italiana di famiglia: pasta fresca ogni mattina, secondi alla brace, dolci della casa e vini locali. Milano, dal 1998."
+  }
+}
