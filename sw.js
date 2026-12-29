@@ -13,7 +13,7 @@
 /* Il build sostituisce 'dev' con l'impronta dei file: ogni pubblicazione
  * cambia sw.js, quindi il browser installa il nuovo worker e aggiorna la
  * shell. La cache delle fotografie resta stabile tra una versione e l'altra. */
-const BUILD = '20261229';
+const BUILD = '20261229d';
 const VERSION = 'osteria-v1-' + BUILD;
 const SHELL_CACHE = VERSION + '-shell';
 const MEDIA_CACHE = 'osteria-media-v1';
@@ -169,6 +169,12 @@ self.addEventListener('fetch', (event) => {
   // I contenuti del ristorante cambiano senza un nuovo deploy: sempre rete.
   if (url.origin === self.location.origin && url.pathname === '/assets/data/content.json') {
     event.respondWith(networkFirst(request, SHELL_CACHE));
+    return;
+  }
+
+  // Modelli 3D: nomi versionati, restano in cache.
+  if (url.origin === self.location.origin && url.pathname.startsWith('/models/')) {
+    event.respondWith(cacheFirst(request, MEDIA_CACHE));
     return;
   }
 

@@ -55,7 +55,7 @@ body{
   font-size:16px;
   line-height:1.65;
   letter-spacing:.01em;
-  overflow-x:hidden;
+  overflow-x:clip;
   -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
 }
@@ -512,9 +512,9 @@ ul{margin:0;padding:0;list-style:none}
   .footer__grid{grid-template-columns:1fr 1fr}
   .gallery{grid-template-columns:repeat(3,1fr);grid-auto-rows:140px}
 }
-/* the desktop nav needs ~960px of room: below that the burger takes over,
+/* the desktop nav needs ~1200px of room: below that the burger takes over,
    otherwise the last link and the CTA button are clipped off the screen */
-@media (max-width:1000px){
+@media (max-width:1200px){
   .nav__links{position:fixed;inset:var(--nav-h) 0 auto 0;flex-direction:column;align-items:stretch;gap:0;padding:1rem clamp(20px,5vw,40px) 1.6rem;
     background:rgba(8,8,8,.97);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);
     transform:translateY(-120%);transition:transform .45s var(--ease);max-height:calc(100svh - var(--nav-h));overflow:auto}
@@ -682,3 +682,127 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 8px)}
 @media (hover:hover) and (pointer:fine){
   #gold-trail{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:80}
 }
+
+/* =========================================================
+   OSTERIA DEL SOLE — aggiunte: sezione Chef, scena 3D,
+   pulsanti nero/oro del sito precedente (con Jost)
+   ========================================================= */
+
+/* ---------- Pulsanti: nero e oro, riflesso metallico, bordo animato ---------- */
+.btn{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  overflow:hidden;isolation:isolate;padding:16px 32px;border-radius:999px;
+  border:1px solid rgba(212,175,55,.62);background:linear-gradient(180deg,#141414,#0d0d0d);color:var(--gold-2);
+  font-family:var(--sans);font-weight:500;font-size:.78rem;line-height:1;letter-spacing:.16em;text-transform:uppercase;
+  text-decoration:none;cursor:pointer;
+  box-shadow:inset 0 1px 0 rgba(245,215,110,.10),0 12px 28px rgba(0,0,0,.45);
+  transform:translate3d(var(--bx,0px),var(--by,0px),0);
+  transition:transform .45s var(--ease),box-shadow .45s ease,color .35s ease,border-color .35s ease;
+}
+.btn::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(115deg,#8C6B20 0%,#D4AF37 35%,#F5D76E 52%,#D4AF37 68%,#8C6B20 100%);
+  transform:scaleX(0);transform-origin:left center;transition:transform .45s var(--ease);
+}
+.btn::after{
+  content:"";position:absolute;top:-25%;bottom:-25%;left:-70%;width:45%;z-index:2;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,248,220,.75),transparent);
+  transform:skewX(-22deg);transition:left .75s var(--ease);
+}
+.btn:hover,.btn:focus-visible{
+  color:#080808;border-color:var(--gold-2);
+  transform:translate3d(var(--bx,0px),calc(var(--by,0px) - 3px),0);
+  box-shadow:0 20px 44px rgba(0,0,0,.6),0 0 30px rgba(212,175,55,.30),inset 0 0 0 1px rgba(245,215,110,.35);
+}
+.btn:hover::before,.btn:focus-visible::before{transform:scaleX(1)}
+.btn:hover::after,.btn:focus-visible::after{left:130%}
+.btn:active{transform:translate3d(var(--bx,0px),calc(var(--by,0px) - 1px),0) scale(.975);transition-duration:.1s}
+.btn--primary{
+  background:linear-gradient(115deg,#A8852A,#D4AF37 32%,#F5D76E 50%,#D4AF37 68%,#A8852A);
+  color:#080808;border-color:rgba(245,215,110,.7);
+  box-shadow:0 12px 28px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,243,209,.35);
+}
+.btn--primary::before{background:linear-gradient(115deg,#A8852A,#D4AF37 32%,#F5D76E 50%,#D4AF37 68%,#A8852A)}
+.btn--primary:hover,.btn--primary:focus-visible{color:#080808;border-color:rgba(245,215,110,.9)}
+.btn--ghost{background:linear-gradient(180deg,#101010,#0a0a0a);color:var(--gold-2);border-color:rgba(212,175,55,.55)}
+.btn--ghost:hover,.btn--ghost:focus-visible{color:#080808;border-color:var(--gold-2)}
+.btn--sm{padding:12px 22px;font-size:.68rem;letter-spacing:.14em}
+.btn:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
+
+/* Pulsanti della scena 3D */
+.dish-btns,.scene-controls{display:flex;flex-wrap:wrap;gap:.55rem}
+.dish-btns button,.scene-controls button{
+  min-height:44px;padding:11px 22px;border-radius:999px;cursor:pointer;
+  border:1px solid rgba(212,175,55,.5);background:linear-gradient(180deg,#101010,#0a0a0a);color:#e9e3d4;
+  font-family:var(--sans);font-weight:500;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
+  transition:color .3s ease,border-color .3s ease,background .35s ease,transform .35s var(--ease),box-shadow .35s ease;
+}
+.dish-btns button:hover,.scene-controls button:hover{color:var(--gold-2);border-color:rgba(212,175,55,.8);transform:translateY(-1px)}
+.dish-btns button[aria-pressed="true"],.scene-controls button[aria-pressed="true"]{
+  background:linear-gradient(115deg,#A8852A,#D4AF37 40%,#F5D76E 55%,#D4AF37 70%,#A8852A);
+  color:#080808;border-color:rgba(245,215,110,.7);
+  box-shadow:0 10px 26px rgba(0,0,0,.5),0 0 22px rgba(212,175,55,.28);
+}
+.dish-btns button:focus-visible,.scene-controls button:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
+
+/* ---------- Sezione Chef ---------- */
+.chef__grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,5vw,72px);align-items:start}
+.chef__media{position:sticky;top:calc(var(--nav-h) + 26px);align-self:start;min-width:0}
+.chef__frame{position:relative;margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);background:var(--carbon-2);aspect-ratio:4/4.7;max-height:600px;box-shadow:var(--shadow-md)}
+.chef__frame::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 55%,rgba(8,8,8,.72))}
+#chef-photo{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.08);will-change:transform}
+.chef__badge{
+  position:absolute;left:18px;bottom:18px;z-index:2;display:flex;align-items:baseline;gap:.5rem;
+  padding:.7rem 1rem;border-radius:14px;border:1px solid var(--line-2);background:rgba(8,8,8,.72);backdrop-filter:blur(8px);
+}
+.chef__badge b{font-family:var(--serif);font-weight:500;font-size:1.9rem;line-height:1;color:var(--gold-2)}
+.chef__badge span{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.chef__copy{min-width:0}
+.chef__copy .lead{margin-bottom:1rem}
+.chef__copy > p{color:var(--muted);line-height:1.75;margin:0 0 1rem;max-width:58ch}
+.chef__points{list-style:none;padding:0;margin:1.5rem 0;display:grid;gap:.8rem}
+.chef__points li{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:.25rem .85rem;padding-bottom:.8rem;border-bottom:1px solid var(--line)}
+.chef__points li::before{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--grad-gold);display:inline-block}
+.chef__points strong{font-family:var(--serif);font-weight:500;font-size:1.16rem;letter-spacing:.01em;color:var(--ivory)}
+.chef__points span{grid-column:2;font-size:.86rem;line-height:1.5;color:var(--muted)}
+.chef__quote{
+  margin:1.6rem 0 0;padding:1.1rem 0 0 1.2rem;border-left:1px solid var(--gold);
+  font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2vw,1.65rem);line-height:1.35;color:var(--ivory);
+}
+.chef__quote cite{display:block;margin-top:.8rem;font-family:var(--sans);font-style:normal;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2)}
+
+/* ---------- Scena 3D dei piatti ---------- */
+.chef__3d{
+  margin-top:clamp(26px,3.6vw,44px);padding:clamp(18px,2.4vw,26px);
+  border:1px solid var(--line);border-radius:22px;
+  background:linear-gradient(180deg,#121212,#0b0b0b);box-shadow:var(--shadow-md);
+}
+.chef__3d-head h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.55rem,2.4vw,2.05rem);line-height:1.12;margin:.25rem 0 .5rem;color:var(--ivory)}
+.chef__3d-head p:last-child{color:var(--muted);font-size:.88rem;line-height:1.6;margin:0 0 1rem}
+.scene-wrap{
+  position:relative;margin-top:.9rem;border-radius:18px;overflow:hidden;border:1px solid var(--line);
+  background:radial-gradient(85% 70% at 50% 38%,#211a0d 0%,#0e0c08 68%,#070707 100%);
+}
+#scene3d{display:block;width:100%;height:clamp(290px,27vw,400px);touch-action:none;cursor:grab}
+#scene3d:active{cursor:grabbing}
+.badge-3d{
+  position:absolute;top:.8rem;left:.8rem;z-index:2;padding:.42rem .8rem;border-radius:999px;
+  border:1px solid rgba(212,175,55,.42);background:rgba(8,8,8,.66);backdrop-filter:blur(8px);
+  color:var(--gold-2);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;
+}
+.scene-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem;margin-top:.9rem}
+.scene-bar .hint{flex:1 1 220px;margin:0;font-size:.8rem;line-height:1.55;color:var(--muted)}
+.scene-bar .hint strong{font-family:var(--serif);font-weight:500;font-size:1.05rem;letter-spacing:.01em;color:var(--ivory)}
+
+@media (max-width:900px){
+  .chef__grid{grid-template-columns:1fr;gap:28px}
+  .chef__media{position:relative;top:auto;width:100%;max-width:520px;margin-inline:auto}
+  .chef__frame{max-height:none;aspect-ratio:4/4.4}
+}
+@media (prefers-reduced-motion:reduce){
+  #chef-photo{transform:none}
+  .btn,.dish-btns button,.scene-controls button{transition:none}
+  .btn::after{display:none}
+}
+
+.nav__link{white-space:nowrap}

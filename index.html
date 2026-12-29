@@ -21,7 +21,8 @@
 <link rel="preload" href="/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/fonts/cormorant-garamond-italic.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/fonts/jost.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="/assets/css/site.css?v=2" />
+<link rel="stylesheet" href="/assets/css/site.css?v=4" />
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head>
 <body>
 <a class="skip" href="#home">Salta al contenuto principale</a>
@@ -39,6 +40,7 @@
     <nav class="nav__links" id="nav-links" aria-label="Navigazione principale">
       <a class="nav__link is-active" href="#home">Home</a>
       <a class="nav__link" href="#esperienza">Esperienza</a>
+      <a class="nav__link" href="#chef">Chef</a>
       <a class="nav__link" href="#menu">Menu</a>
       <a class="nav__link" href="#bar">Bar 3D</a>
       <a class="nav__link" href="#galleria">Galleria</a>
@@ -198,6 +200,57 @@
           <p class="card3d__hint">Tocca o passa il mouse per i dettagli</p>
         </div>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHEF + PIATTI IN 3D ============ -->
+<section class="section chef" id="chef">
+  <div class="wrap">
+    <div class="chef__grid">
+      <div class="chef__media" data-reveal="left">
+        <figure class="chef__frame">
+          <img id="chef-photo" src="/images/chef.jpg" alt="Marco Bianchi, chef dell'Osteria del Sole, in cucina" loading="lazy" decoding="async" width="800" height="1000" />
+        </figure>
+        <div class="chef__badge"><b>28</b><span>anni in cucina</span></div>
+      </div>
+      <div class="chef__col">
+        <div class="chef__copy" data-reveal="right">
+          <p class="eyebrow">Lo chef</p>
+          <h2>Marco <span class="italic gold-text">Bianchi.</span></h2>
+          <p class="lead">Cucino da quando avevo sedici anni. Ogni mattina scelgo le materie prime e preparo la pasta fresca per la sera.</p>
+          <p>Marco è cresciuto nella trattoria di famiglia, tra pentole e mercato. Oggi guida la cucina dell'Osteria del Sole con una regola semplice: pochi piatti, stagioni rispettate e sughi cotti senza fretta.</p>
+          <ul class="chef__points">
+            <li><strong>Pasta fresca</strong><span>Tirata a mano ogni mattina.</span></li>
+            <li><strong>Fuoco e brace</strong><span>Carne e pesce alla griglia, senza scorciatoie.</span></li>
+            <li><strong>Produttori vicini</strong><span>Fornitori scelti a chilometro zero.</span></li>
+          </ul>
+          <blockquote class="chef__quote">“Un piatto buono si riconosce dal profumo che arriva prima del cameriere.”<cite>Marco Bianchi, chef dell'Osteria del Sole</cite></blockquote>
+        </div>
+        <div class="chef__3d" data-reveal>
+          <div class="chef__3d-head">
+            <p class="eyebrow">In 3D</p>
+            <h3>I piatti dello chef, <span class="italic gold-text">da vicino.</span></h3>
+            <p>Modelli interattivi: trascina per ruotare, usa la rotellina o le dita per lo zoom. Scegli il piatto con i pulsanti.</p>
+          </div>
+          <div class="dish-btns" role="group" aria-label="Scegli il piatto 3D">
+            <button type="button" data-dish="pasta" data-label="Tagliatelle al ragù" data-desc="Pasta fresca tirata a mano, ragù cotto 8 ore, basilico e parmigiano 24 mesi." aria-pressed="true">Pasta</button>
+            <button type="button" data-dish="tiramisu" data-label="Tiramisù della casa" data-desc="Mascarpone montato a mano, savoiardi al caffè e cacao amaro. Ricetta di famiglia." aria-pressed="false">Tiramisù</button>
+            <button type="button" data-dish="vino" data-label="Calice di vino rosso" data-desc="Selezione di vini rossi locali, servita nel calice di cristallo." aria-pressed="false">Vino</button>
+          </div>
+          <div class="scene-wrap">
+            <span class="badge-3d">3D · Trascina e ruota</span>
+            <canvas id="scene3d" aria-label="Modello 3D interattivo del piatto scelto"></canvas>
+          </div>
+          <div class="scene-bar">
+            <p class="hint"><strong id="dish-caption">Tagliatelle al ragù</strong> · <span id="dish-desc">Pasta fresca tirata a mano, ragù cotto 8 ore, basilico e parmigiano 24 mesi.</span></p>
+            <div class="scene-controls">
+              <button type="button" id="scene-rotate" aria-pressed="true">Rotazione</button>
+              <button type="button" id="scene-reset">Vista iniziale</button>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -838,7 +891,7 @@
 <script src="/assets/js/content.js?v=2"></script>
 <script src="/assets/js/email.js?v=2"></script>
 <script src="/assets/js/drink-model.js?v=2"></script>
-<script src="/assets/js/app.js?v=2" defer></script>
+<script src="/assets/js/app.js?v=4" defer></script>
 <script src="/assets/js/pwa.js?v=2" defer></script>
 <script src="/assets/js/chatbot.js?v=2" defer></script>
 </body>

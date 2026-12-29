@@ -635,7 +635,8 @@ var lumiereBoot = function () {
     galleryRows.forEach(function (row, r) {
       var span = Math.max(0, row.scrollWidth - window.innerWidth);
       var shift = Math.min(span, travel * 0.45);
-      var x = r % 2 === 0 ? shift - span : -shift;
+      var offset = Math.min(96, window.innerWidth * 0.075);
+      var x = r % 2 === 0 ? shift - span + offset : -shift - offset;
       row.style.transform = 'translate3d(' + x.toFixed(1) + 'px,0,0)';
     });
   }
@@ -1986,6 +1987,54 @@ var lumiereBoot = function () {
     motionQuery.addEventListener('change', function () { reduceMotion = motionQuery.matches; });
   }
 };
+
+/* Sezione Chef: la foto resta in vista e si muove con lo scorrimento. */
+(function initChefScroll() {
+  var photo = document.getElementById('chef-photo');
+  var section = document.getElementById('chef');
+  if (!photo || !section) { return; }
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { photo.style.transform = 'none'; return; }
+  var tick = 0;
+  function update() {
+    tick = 0;
+    var r = section.getBoundingClientRect();
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    if (r.bottom < -100 || r.top > vh + 100) { return; }
+    var progress = (vh - r.top) / (vh + r.height);
+    var y = (progress - 0.5) * 54;
+    photo.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0) scale(1.08)';
+  }
+  function queue() {
+    if (tick) { return; }
+    tick = window.requestAnimationFrame ? window.requestAnimationFrame(update) : setTimeout(update, 16);
+  }
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  update();
+})();
+
+/* Scena 3D dei piatti: il modulo arriva solo quando la sezione si avvicina. */
+(function initDishScene() {
+  var canvas = document.getElementById('scene3d');
+  if (!canvas) { return; }
+  var started = false;
+  function go() {
+    if (started) { return; }
+    started = true;
+    import('/assets/js/scene-3d.js?v=2').catch(function () { /* resta il resto del sito */ });
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) { return; }
+      io.disconnect();
+      go();
+    }, { rootMargin: '450px 0px' });
+    io.observe(canvas);
+  } else {
+    window.addEventListener('load', go, { once: true });
+  }
+})();
 
 /* Scia del cursore: piccole scintille oro che seguono il puntatore. */
 (function initGoldTrail() {

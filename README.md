@@ -3,7 +3,7 @@
 Sito statico del ristorante Osteria del Sole. Solo HTML, CSS e JavaScript, una pagina con sezioni e menu a scorrimento.
 La struttura, i font, gli effetti e le parti statiche vengono dal sito del ristorante Lumière (repository `simonedagostino-ai/LUMIERE`), adattati all'Osteria del Sole con testi, piatti, foto e palette nero/oro.
 
-Dell'Osteria restano la galleria a due file di foto che scorrono con la pagina e la scia di scintille oro del cursore.
+Dell'Osteria restano la galleria a due file di foto che scorrono con la pagina, la scia di scintille oro del cursore, i pulsanti nero/oro e i modelli 3D dei piatti.
 Non ci sono parti che richiedono un backend: niente pannello di gestione, niente API, niente login, niente database.
 I moduli di prenotazione e contatti compongono un'email nel browser e la mostrano in anteprima: l'email parte solo se il cliente la invia dal proprio Gmail.
 
@@ -13,7 +13,7 @@ Repository GitHub: `https://github.com/simonedagostino-ai/osteria-del-sole`
 
 ```text
 ristorante/                 <- radice del sito (nel repo GitHub: radice del repo)
-├── index.html              <- unica pagina: hero, esperienza, menu, bar 3D, galleria, prenota, recensioni, contatti
+├── index.html              <- unica pagina: hero, esperienza, chef con piatti 3D, menu, bar 3D, galleria, prenota, recensioni, contatti
 ├── config.js               <- percorso dei contenuti (/assets/data/content.json)
 ├── sw.js                   <- service worker: sito disponibile anche offline
 ├── manifest.webmanifest    <- installazione come app (PWA)
@@ -21,11 +21,13 @@ ristorante/                 <- radice del sito (nel repo GitHub: radice del repo
 ├── robots.txt
 ├── _headers                <- regole di cache e sicurezza per Cloudflare Pages
 ├── icons/                  <- icone PWA (192, 512, maskable 512, apple-touch-icon)
+├── models/                 <- modelli 3D dei piatti (pasta-plate, tiramisu-real, wine-glass, wine-bottle)
 ├── assets/
 │   ├── css/site.css        <- tutti gli stili (palette nero/oro, tipografia, animazioni, responsive)
 │   ├── data/content.json   <- testi, orari, categorie, piatti, galleria, esperienze, recensioni
 │   └── js/
-│       ├── app.js          <- navigazione, animazioni, menu, 3D, galleria, scia del cursore, prenotazione, contatti, orari
+│       ├── app.js          <- navigazione, animazioni, menu, 3D, galleria, chef, scia del cursore, prenotazione, contatti, orari
+│       ├── scene-3d.js     <- scena 3D dei piatti con i modelli .glb (Three.js, caricata solo quando serve)
 │       ├── content.js      <- carica content.json e aggiorna i contenuti
 │       ├── email.js        <- compone l'email di prenotazione e di contatto
 │       ├── drink-model.js  <- modello 3D degli aperitivi (Three.js)
@@ -45,7 +47,10 @@ ristorante/                 <- radice del sito (nel repo GitHub: radice del repo
 
 ## Cosa resta dell'Osteria del Sole
 
-- **Galleria a due file**: 15 foto in due file orizzontali che scorrono in direzioni opposte mentre si scorre la pagina. Clic su una foto: si apre il visore a schermo intero con frecce, swipe, tasti freccia e Esc.
+- **Sezione Chef**: foto di Marco Bianchi in una colonna che resta in vista mentre si scorre; a destra biografia, punti forti e citazione. La foto si muove con un effetto di parallasse.
+- **Piatti in 3D**: nella sezione Chef ci sono i modelli 3D del sito precedente (pasta, tiramisù, vino) con i pulsanti Pasta, Tiramisù, Vino, Rotazione e Vista iniziale. Trascina per ruotare, rotellina o dita per lo zoom. Modelli in `models/`, crediti in `models/CREDITS.md`.
+- **Pulsanti**: stile nero/oro del sito precedente (riflesso metallico, bordo oro, riempimento oro al passaggio) con il font Jost del sito attuale.
+- **Galleria a due file**: 15 foto in due file orizzontali sfalsate, una spostata a destra e una a sinistra, che scorrono in direzioni opposte mentre si scorre la pagina. Clic su una foto: si apre il visore a schermo intero con frecce, swipe, tasti freccia e Esc.
 - **Scia del cursore**: piccole scintille oro che seguono il puntatore (solo su computer con mouse, disattivata con "riduci movimento").
 - Contenuti: 19 piatti in 6 categorie, 15 foto in galleria, 3 esperienze, 4 recensioni di esempio, orari, contatti e testi.
 - Palette: `#080808`, `#111111`, `#D4AF37`, `#F5D76E`, `#8C6B20`, `#F4F0E6`.
@@ -56,6 +61,7 @@ ristorante/                 <- radice del sito (nel repo GitHub: radice del repo
 |---|---|
 | Logo / Home | `#home` |
 | Esperienza | `#esperienza` |
+| Chef | `#chef` |
 | Menu | `#menu` |
 | Bar 3D | `#bar` |
 | Galleria | `#galleria` |
